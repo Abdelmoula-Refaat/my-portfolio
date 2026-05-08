@@ -87,6 +87,8 @@ const NAV_LINKS = [
 const skillGroups = [
   { title: "Languages & Frameworks", items: cv.skills.languagesAndFrameworks },
   { title: "Libraries & Tools", items: cv.skills.librariesAndTools },
+  { title: "Backend & Runtime", items: cv.skills.backendAndRuntime },
+  { title: "Database & Data", items: cv.skills.databaseAndData },
   { title: "APIs & Integration", items: cv.skills.apisAndIntegration },
   { title: "Version Control & Other", items: cv.skills.versionControlAndOther },
 ];
@@ -112,7 +114,7 @@ export default function Home() {
         <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-5 sm:px-8">
           {/* Logo */}
           <a href="#" className="text-lg font-bold tracking-tight text-foreground">
-            MF<span className="text-accent">.</span>
+            AR<span className="text-accent">.</span>
           </a>
 
           {/* Desktop nav */}

@@ -9,7 +9,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Muhamed Ahmed Fouda — Front-End Developer",
+  title: "Abdelmoula Refaat — Front-End Developer",
   description:
     "Front-End Developer specializing in React.js and Next.js. Building high-performance, pixel-perfect web applications with modern technologies.",
   keywords: [
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     "Next.js",
     "TypeScript",
     "Portfolio",
-    "Muhamed Fouda",
+    "Abdelmoula Refaat",
   ],
 };
 
